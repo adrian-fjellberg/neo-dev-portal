@@ -42,21 +42,22 @@ All the commands described in this document conform with these conventions:
 
 The commands listed in the table below requires you to open the wallet before invoking.
 
-| Command                                           | Parameters                    | Description                                          |
-| ------------------------------------------------- | ----------------------------- | ---------------------------------------------------- |
+| Command                                           | Parameters                   | Description                                          |
+| ------------------------------------------------- | ---------------------------- | ---------------------------------------------------- |
 | [change password](#change-password)               |                        | Changes the wallet password                          |
-| list address                                      |                               | lists all the accounts in the wallet.                |
-| list asset                                        |                               | Lists all assets in the wallet.                      |
-| list key                                          |                               | Lists all public keys in your wallet.                |
-| [show gas](#show-gas)                             |                               | Lists all the GAS in your wallet.                    |
-| [create address](#create-address)                 | [count=1]                     | Creates address / batch create address               |
+| list address                                      |                              | lists all the accounts in the wallet.                |
+| list asset                                        |                              | Lists all assets in the wallet.                      |
+| list key                                          |                              | Lists all public keys in your wallet.                |
+| [show gas](#show-gas)                             |                              | Lists all the GAS in your wallet.                    |
+| [create address](#create-address)                 | [count=1]                    | Creates address / batch create address               |
 | [import key](#import-key)                         | `<wifOrFile>`          | Imports a private key / bulk import of private keys. |
 | [export key](#export-key)                         | \[path=null] \[scriptHash=null] | Exports private keys.                                |
-| [import multisigaddress](#import-multisigaddress) | `<m>` `<publicKeys>`                                           | Creates a multi-signature contract.                  |
+| [import multisigaddress](#import-multisigaddress) | `<m>` `<publicKeys>`                                         | Creates a multi-signature contract.                  |
 | [import watchonly](#import-watchonly) | `<addressOrFile>` | Imports the watch-only address (e.g. contract address)|
 | [send](#send)                                  | `<id>` `<alias>` `<address>` `<amount>` \[from=null] \[data=null] \[signerAccounts=null] | Sends assets to the specified address.                       |
-| [sign](#sign)                                     | `<jsonObjectToSign>`                    | Signs the transaction. The parameter is the json string that records the transaction information. |
-| [cancel](#cancel)                                     | `<txid>` [sender=null] [signerAccounts=null]                    | Cancel unconfirmed transactions (in memory pool) |
+| [sign](#sign)                                     | `<jsonObjectToSign>`                  | Signs the transaction. The parameter is the json string that records the transaction information. |
+| [sign_message](#sign_message)                             | `<message>`                  | Signs an arbitrary UTF-8 message using one or more accounts from the currently open wallet. |
+| [cancel](#cancel)                                     | `<txid>` [sender=null] [signerAccounts=null]                  | Cancel unconfirmed transactions (in memory pool) |
 
 ### Contract commands
 
