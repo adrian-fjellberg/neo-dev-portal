@@ -181,11 +181,11 @@ If you see messy codes that is because some data types cannot be converted. You 
 
 ### create wallet
 
-Creates a wallet file in the .db3 or .json format. A wallet password is required to be specified during the process. 
+Creates a wallet file in the .db3 or .json format. A wallet password is required to be specified during the process.
 
 #### Syntax
 
- `create wallet <path>` 
+`create wallet <path>`
 
 #### Example
 
@@ -202,11 +202,11 @@ The wallet file is generated under the neo-cli root directory. If you want to se
 
 ### delete address
 
-Delete an address from wallet. 
+Delete an address from wallet.
 
 #### Syntax
 
- `delete address <address>` 
+`delete address <address>`
 
 #### Example
 
@@ -223,7 +223,7 @@ Opens the wallet file at the specified path. The wallet password is required to 
 
 #### Syntax
 
- `open wallet <path>` 
+`open wallet <path>`
 
 #### Example
 
@@ -238,7 +238,7 @@ Changes the wallet password.
 
 #### Syntax
 
- `change password` 
+`change password`
 
 #### Example
 
@@ -256,7 +256,7 @@ Upgrades the old .db3 wallet file into the .json format.
 
 #### Syntax
 
- `upgrade wallet <path>` 
+`upgrade wallet <path>`
 
 #### Example
 
@@ -271,7 +271,7 @@ lists all the unclaimed GAS in the current wallet.
 
 #### Syntax
 
-`show gas` 
+`show gas`
 
 #### Example
 
@@ -284,7 +284,7 @@ unclaimed gas: 16.7367406
 This command does not show the GAS that has been claimed. Use `list asset` instead.
 :::
 
-On Neo N3, The GAS in an account is claimed automatically every time when the number of Neo in the account changes.  
+On Neo N3, The GAS in an account is claimed automatically every time when the number of Neo in the account changes.
 
 ### create address
 
@@ -292,7 +292,7 @@ Creates a new address. One can also enter `create address 100` to create 100 new
 
 #### Syntax
 
-`create address [n]` 
+`create address [n]`
 
 ##### Parameters
 
@@ -313,7 +313,7 @@ Queries the balance of specified token at the specified address
 
 #### Syntax
 
- `balanceof <tokenHash> <address>`
+`balanceof <tokenHash> <address>`
 
 ##### Parameters
 
@@ -339,7 +339,7 @@ Queries the precision of specified token
 
 #### Syntax
 
- `decimals <tokenHash>`
+`decimals <tokenHash>`
 
 ##### Parameters
 
@@ -362,7 +362,7 @@ Queries the name of specified token
 
 #### Syntax
 
- `name <tokenHash>`
+`name <tokenHash>`
 
 ##### Parameters
 
@@ -384,7 +384,7 @@ Queries the total supply of specified token
 
 #### Syntax
 
- `totalsupply <tokenHash>`
+`totalsupply <tokenHash>`
 
 ##### Parameters
 
@@ -414,7 +414,7 @@ Invokes the transfer method to transfer the specified token.
 
 #### Syntax
 
- `transfer <tokenHash> <to> <amount> [from=null] [data=null] [signersAccounts=null]`
+`transfer <tokenHash> <to> <amount> [from=null] [data=null] [signersAccounts=null]`
 
 ##### Parameters
 
@@ -440,7 +440,7 @@ Lists all the native contract names and scripthash.
 
 #### Syntax
 
- `list nativecontract`
+`list nativecontract`
 
 
 #### Example
@@ -465,7 +465,7 @@ Gets the latest voting information of the specific account, including the addres
 
 #### Syntax
 
- `get accountstate <address>` 
+`get accountstate <address>`
 
 ##### Parameter
 
@@ -491,7 +491,7 @@ Gets candidates' public keys and votes
 
 #### Syntax
 
- `get candidates`
+`get candidates`
 
 #### Example
 
@@ -511,7 +511,7 @@ Gets the committee member's public key
 
 #### Syntax
 
- `get committee`
+`get committee`
 
 #### Example
 
@@ -531,7 +531,7 @@ Gets the next validator's public key
 
 #### Syntax
 
- `get next validators`
+`get next validators`
 
 #### Example
 
@@ -551,7 +551,7 @@ Registers the candidate
 
 #### Syntax
 
- `register candidate <account> [maxGas=1010]`
+`register candidate <account> [maxGas=1010]`
 
 ##### Parameters
 
@@ -577,7 +577,7 @@ Unregisters the candidate
 
 #### Syntax
 
- `unregister candidate <account>`
+`unregister candidate <account>`
 
 ##### Parameters
 
@@ -601,7 +601,7 @@ Votes for candidates
 
 #### Syntax
 
- `vote <senderAccount> <publicKey>`
+`vote <senderAccount> <publicKey>`
 
 ##### Parameters
 
@@ -627,7 +627,7 @@ Cancel the voting
 
 #### Syntax
 
- `unvote <senderAccount>`
+`unvote <senderAccount>`
 
 ##### Parameter
 
@@ -651,7 +651,7 @@ Exports private key of the address to the specified file. The command also requi
 
 #### Syntax
 
- `export key [address] [path]`
+`export key [address] [path]`
 
 ##### Parameters
 
@@ -689,7 +689,7 @@ Imports a private key, or  a file with a number of private keys.
 
 #### Syntax
 
- `import key <wif | path>`
+`import key <wif | path>`
 
 ##### Parameters
 
@@ -711,7 +711,7 @@ If there is a specified file, the file is in the private key format. Refer to ex
 
 ### import multisigaddress
 
-Creates a multi-party signed address. 
+Creates a multi-party signed address.
 
 #### Syntax
 
@@ -767,7 +767,7 @@ Transfers the asset to the specified address. The command requires the verificat
 
 #### Example
 
-Transfer 100 Neo to the address Ni5iS2XHazKZtXfzLJbdyDk8UUcGBZGePR: 
+Transfer 100 Neo to the address Ni5iS2XHazKZtXfzLJbdyDk8UUcGBZGePR:
 
 ```
 neo> send 0xd2a4cff31913016155e38e474a2c06d08be276cf Ni5iS2XHazKZtXfzLJbdyDk8UUcGBZGePR 100
@@ -808,11 +808,11 @@ This command is used to sign ContractParametersContext. The translation can be b
 
 #### Syntax
 
-`sign <jsonObjectToSign>` 
+`sign <jsonObjectToSign>`
 
 ##### Parameters
 
-`jsonObjectToSign`: The json string that records the transaction information. 
+`jsonObjectToSign`: The json string that records the transaction information.
 
 #### Example
 
@@ -824,6 +824,51 @@ Signed Output:
 
 The signed json string is returned. If the signature is complete, you can broadcast the transaction using the command `relay`.
 
+
+### sign_message
+
+Signs an arbitrary UTF-8 message using one or more accounts from the currently open wallet.
+This command allows users to produce verifiable signatures without creating a transaction.
+
+The command automatically performs the canonical Neo message-signing procedure to ensure that arbitrary messages cannot be misinterpreted as valid transactions.
+
+#### Syntax
+
+`sign_message <message>`
+
+##### Parameters
+
+`message`: The text message to sign (UTF-8 encoded).
+
+#### Example
+
+```
+neo> sign_message "Hello, Neo!"
+password: ********
+
+Signed Payload: 010001f0...
+
+Address: NhzA5hK...
+  PublicKey: 023e9f...
+  Salt: 42a0df62e01367f430842f2f551d46a4
+  Signature: 30450221...
+```
+
+#### How to verify the signed message
+
+When signing messages for Neo, the message must first be encoded into a specific payload format to prevent it from being interpreted as a valid transaction.
+The CLI handles this automatically, using the canonical structure:
+
+```
+010001f0 + <VarBytes(salt + message)> + 0000
+```
+
+* `010001f0` — prefix marking the payload as an *invalid transaction envelope*
+* `VarBytes(...)` — serialized length + UTF-8 bytes of the salt and message
+* `0000` — suffix completing the invalid transaction marker
+
+This ensures the resulting data is **not valid as a transaction** on the Neo network, while still being **deterministic and verifiable** for off-chain authentication or signature verification.
+
 ### cancel
 
 Cancel unconfirmed transactions (in memory pool).
@@ -831,7 +876,7 @@ Only transactions in the memory pool can be canceled, e.g. if you send two ident
 
 #### Syntax
 
-`cancel <txid> [sender=null] [signerAccounts=null]` 
+`cancel <txid> [sender=null] [signerAccounts=null]`
 
 #### Example
 
@@ -849,7 +894,7 @@ Deploys a contract on the blockchain.
 
 #### Syntax
 
-`deploy <nefFilePath> [manifestFile]` 
+`deploy <nefFilePath> [manifestFile]`
 
 ##### Parameters
 
@@ -868,19 +913,19 @@ Signed and relayed transaction with hash=0xab6dd63ea36a7c95580b241f34ba756e62c76
 
 ### invoke
 
-Invokes a contract. 
+Invokes a contract.
 
 #### Syntax
 
-`invoke <scriptHash> <operation> [contractParameters=null] [sender=null] [signerAccounts=null][maxGas]` 
+`invoke <scriptHash> <operation> [contractParameters=null] [sender=null] [signerAccounts=null][maxGas]`
 
 ##### Parameters
 
 - `scripthash`: Contract hash to invoke.
 
-- `command`: Method name in the contract, which can be followed by input parameters separated by space. 
+- `command`: Method name in the contract, which can be followed by input parameters separated by space.
 
-- `contractParameters`: Parameters to invoke. You need to pass in JSON-formatted string. For ByteArray type, encode it with Base64 in advance. 
+- `contractParameters`: Parameters to invoke. You need to pass in JSON-formatted string. For ByteArray type, encode it with Base64 in advance.
 
   For example, the address `NfKA6zAixybBHHpmaPYPDywoqDaKzfMPf9` can be converted to the hexadecimal big-endian script hash  `0xe4b0b6fa65a399d7233827502b178ece1912cdd4` or the Base64-encoded script hash `1M0SGc6OFytQJzgj15mjZfq2sOQ=`. The JSON-formatted parameters are:
 
@@ -916,7 +961,7 @@ relay tx(no|yes):
 
 - `VM State`: there are two states:
   - `HALT` : the virtual machine executes successfully.
-  - `FAULT` : the virtual machine exits during execution due to an exception. 
+  - `FAULT` : the virtual machine exits during execution due to an exception.
 - `Gas Consumed`: the system fees consumed for smart contract invocation.
 - `Evaluation Stack`: shows the result of contract execution, where the value is encoded with Base64.
 
@@ -985,14 +1030,14 @@ Upgrades a contract.
 
 #### Syntax
 
-`update <scriptHash> <filePath> <manifestPath> <sender> [signerAccounts=null]` 
+`update <scriptHash> <filePath> <manifestPath> <sender> [signerAccounts=null]`
 
 ##### Parameters
 
 - `scriptHash`: hash of the contract to update
 
 - `nefFilePath`: File path to the NeoVM executable file nef.
-- `manifestFile`: Path of the manifest.json file which records all the contract interfaces and configuration. If not specified, the manifest.json with the same name as nef will be automatically matched.  
+- `manifestFile`: Path of the manifest.json file which records all the contract interfaces and configuration. If not specified, the manifest.json with the same name as nef will be automatically matched.
 - `sender`: The transaction sender that pays for GAS
 - `signerAccounts`: An array of co-signed addresses and only supports standard accounts (single address). After filling in Neo-CLI will append signatures of all addresses in the array to the invocation transaction.
 
@@ -1011,11 +1056,11 @@ Signed and relayed transaction with hash=0x4587846a2cbc8574e16ce04e95e8c73d76b88
 
 ### relay
 
-After signing completed, this command can be used to broadcast the transaction information.  
+After signing completed, this command can be used to broadcast the transaction information.
 
 #### Syntax
 
-`relay <jsonObjectToSign>` 
+`relay <jsonObjectToSign>`
 
 ##### Parameters
 
@@ -1173,7 +1218,7 @@ Loaded plugins:
 
 Installs plugins.
 
-`install [Plugin name]` 
+`install [Plugin name]`
 
 To install a plugin, enter the command as follows:
 
@@ -1195,7 +1240,7 @@ Exports all or the specified state data.
 
 ### export blocks
 
-Exports the block data from the specified block height. The output can be used for offline synchronization. 
+Exports the block data from the specified block height. The output can be used for offline synchronization.
 
 #### Syntax
 
@@ -1207,7 +1252,7 @@ Exports the block data from the specified block height. The output can be used f
 
 ### show blocks
 
-Output block details via block height or block hash. 
+Output block details via block height or block hash.
 
 #### Syntax
 
@@ -1251,7 +1296,7 @@ neo> show block 332
 
 ### show contract
 
-Output contract details by contract name or contract hash. 
+Output contract details by contract name or contract hash.
 
 #### Syntax
 
